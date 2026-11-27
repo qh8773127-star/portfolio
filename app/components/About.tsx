@@ -24,7 +24,7 @@ export default function About() {
               <strong className="text-gray-900 dark:text-white">
                 Ali Haider
               </strong>
-              , a passionate Full-Stack and AI Developer. I specialize in
+              , a passionate Software Engineer & AI Developer. I specialize in
               building scalable SaaS applications, robust backends, and
               integrating cutting-edge AI/LLM solutions (like RAG) into
               real-world products.

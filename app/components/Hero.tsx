@@ -69,7 +69,7 @@ export default function Hero() {
             <span className="text-blue-600 dark:text-blue-500">Ali Haider</span>
             <br />
             <span className="text-lg sm:text-2xl md:text-4xl lg:text-5xl text-gray-700 dark:text-gray-300">
-              Full-Stack & AI Dev
+              Software Engineer & AI Developer
             </span>
           </h1>
           <p className="hidden md:block text-lg text-gray-600 dark:text-gray-400 max-w-2xl">

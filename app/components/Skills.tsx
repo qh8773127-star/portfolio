@@ -54,7 +54,7 @@ const skillCategories = [
   {
     title: "Languages & Concepts",
     icon: <Terminal className="text-gray-700 dark:text-gray-300" size={24} />,
-    skills: ["C++", "OOP", "Full-Stack Development", "Communication"],
+    skills: ["C++", "OOP", "Full-Stack Development", "Communication","DSA","Python"],
   },
   {
     title: "Deployment",

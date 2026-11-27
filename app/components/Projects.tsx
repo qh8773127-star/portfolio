@@ -31,7 +31,7 @@ const projectsData = [
   {
     title: "CareerSyncAi",
     description:
-      "An AI-powered career assistant that uses RAG architecture and LLMs to provide personalized job recommendations and resume analysis.",
+      "An AI-powered career assistant that uses RAG architecture and LLMs to provide personalized job recommendations and resume analysis, and deployed on Vercel.",
     image: "/career_ai.png",
     tech: [
       "Next.js",
@@ -51,7 +51,7 @@ const projectsData = [
   {
     title: "Team Task Manager",
     description:
-      "A secure SaaS platform to create teams, assign tasks, and track progress. Built with Express Session, Passport.js, and deployed on GCP.",
+      "A secure SaaS platform to create teams, assign tasks, and track progress. Built with Express Session, Passport.js, and deployed on Render.",
     image: "/team_manager.png",
     tech: [
       "React.js",
